@@ -1,0 +1,14 @@
+{
+  "split": {
+    "celah_hari": 69,
+    "batas_uji": "2021-12-09",
+    "hari_latih": 18,
+    "hari_uji": 11,
+    "terpakai_latih": 0.5777777777777777,
+    "terpakai_uji": 0.12121212121212122
+  },
+  "terpilih": [
+    "A_riwayat",
+    "RandomForest"
+  ]
+}

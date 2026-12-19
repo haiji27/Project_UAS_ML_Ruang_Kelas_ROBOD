@@ -1,0 +1,9 @@
+id,set,hari,hour,used_prev_hour,peak_prev_hour,hours_used_today,same_slot_last_week,prev_day_used_hours
+S1,1,Kamis,13,1.0,3.0,2,,
+S2,2,Rabu,14,0.0,0.0,0,0.0,0.0
+S3,1,Kamis,12,0.0,0.0,1,,
+S4,2,Selasa,9,0.0,0.0,0,,0.0
+S5,1,Jumat,11,1.0,1.0,1,,4.0
+S6,2,Kamis,16,0.0,0.0,2,0.0,5.0
+S7,1,Jumat,7,0.0,0.0,0,,4.0
+S8,2,Senin,19,0.0,0.0,0,,6.0

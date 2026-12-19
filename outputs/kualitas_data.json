@@ -1,0 +1,21 @@
+{
+  "baris_mentah": 8352,
+  "rentang": [
+    "2021-09-07 00:00:00",
+    "2021-12-23 23:55:00"
+  ],
+  "hari_ada_data": 29,
+  "persen_nol": 0.789272030651341,
+  "missing_per_kolom": {
+    "voc": 14,
+    "sound_pressure_level": 14,
+    "indoor_relative_humidity": 14,
+    "illuminance": 14,
+    "pm2.5": 14,
+    "indoor_co2": 14,
+    "chilled_water_energy": 10,
+    "fcu_fan_energy": 10,
+    "fcu_fan_speed": 9,
+    "supply_air_pressure": 9
+  }
+}
