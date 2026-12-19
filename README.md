@@ -361,8 +361,6 @@ Ringkasan:
 
 Berikut visualisasi matriks konfusi Random Forest Desain A yang dibuat dari jumlah TN, FP, FN, dan TP pada laporan pengujian (165 slot).
 
-![Matriks konfusi Random Forest Desain A](image/matriks-konfusi-random-forest.png)
-
 *TN = 134, FP = 11, FN = 9, dan TP = 11. Visualisasi ini dibuat dari angka laporan, bukan hasil simulasi atau data dummy.*
 
 ### 9.5 Kontribusi fitur
